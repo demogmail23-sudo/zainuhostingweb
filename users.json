@@ -1,0 +1,19 @@
+{
+  "ZAINU121": {
+    "password": "a6c1142893a1619a39520fd8af048ec6b8f1b7235a66f2ee56fa6de9290f420d",
+    "created_at": "2026-04-27T10:04:45.585148",
+    "last_login": "2026-04-27T10:04:45.590366",
+    "theme": "premium",
+    "is_admin": true,
+    "can_create_users": true
+  },
+  "ZAINU": {
+    "password": "e9728b790dd8b62b89b868c832219f787409008ac437aed7647a5c316787578a",
+    "created_at": "2026-04-27T10:06:21.006477",
+    "last_login": "2026-04-27T10:06:59.549038",
+    "theme": "blue",
+    "is_admin": false,
+    "created_by_admin": true,
+    "created_by": "ZAINU121"
+  }
+}
